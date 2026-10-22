@@ -124,6 +124,18 @@ CARPETA = {
     'gp-rider-eggs-01': 'GIMMICK/GP/GP RIDER EGGS 01',
 
     # ---- ROPA Y EXTRAS (un producto por diseno; ver docstring)
+    'sg-sodo2-muton': 'PROTAGONISTA/SO-DO/SO-DO MUTON',
+    'sg-sodo2-tigul': 'PROTAGONISTA/SO-DO/SO-DO TIGUL',
+    'dx-legend-set-03': 'GIMMICK/DX/DX LEGEND RIDER EGGS SET 03',
+    'dx-legend-set-04': 'GIMMICK/DX/DX LEGEND RIDER EGGS SET 04',
+    'dx-legend-set-05': 'GIMMICK/DX/DX LEGEND RIDER EGGS SET 05',
+    'dx-zodiac-weapons-02': 'ARMA/DX/DX TWELVE ZODIAC ALLIANCE RIDER WEAPONS SET 02',
+    'dx-expack-blue': 'DISPOSITIVO/DX/DX EXPACK (BLUE VER.)',
+    'dx-expack-red': 'DISPOSITIVO/DX/DX EXPACK (RED VER.)',
+    'dx-expack-purple': 'DISPOSITIVO/DX/DX EXPACK (PURPLE VER.)',
+    'dx-expack-yellow': 'DISPOSITIVO/DX/DX EXPACK (YELLOW VER.)',
+    'promo-asobo-book': 'GIMMICK/KODANSHA/KAMEN RIDER MY-TH TO ASOBO',
+    'promo-oneshot-cd-toy': 'GIMMICK/AVEX/THEME SONG CD ONE SHOT CD+TOY',
     'promo-hero-tshirt': 'ROPA/PREMIUM BANDAI/HERO T-SHIRT KAMEN RIDER MY-TH (HIBIKI RIDE EGGS VER.)',
     'ropa-tee-maou': 'ROPA/PREMIUM BANDAI/HERO T-SHIRT KAMEN RIDER MAOU (HIBIKI RIDE EGGS VER.)',
     'ropa-tee-rid': 'ROPA/PREMIUM BANDAI/HERO T-SHIRT KAMEN RIDER RID (HIBIKI RIDE EGGS VER.)',
@@ -298,5 +310,5 @@ PROCEDENCIAS_USADAS = [
     'sodo', 'sg-kit', 'sg-random',
     'dx', 'dx-random', 'buckles',
     'promo', 'gp',
-    'pbandai', 'shimamura', 'crane', 'kodansha', 'tokullectibles', 'converge',   # Ropa, Extras y nuevos
+    'pbandai', 'shimamura', 'crane', 'kodansha', 'tokullectibles', 'converge', 'avex',   # Ropa, Extras y nuevos
 ]

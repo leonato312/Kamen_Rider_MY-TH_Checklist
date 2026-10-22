@@ -46,17 +46,17 @@ publicar hay que clonar el remoto, traer los cambios y revisar `git diff`
 **Coleccionable principal:** los **Eggs**, en dos familias — **Ride Eggs**
 (numerados, más las versiones Legend Rider) y **Seed Eggs** (temática animal,
 más las Legend). Es el gimmick masivo. El menor son los **Bone Buckles**.
-La barra lateral cuenta **81 piezas** (DX 53 · SG 12 · GP 12 · Buckles 4).
+La barra lateral cuenta **93 piezas** (DX 65 · SG 12 · GP 12 · Buckles 4).
 
-**Tamaño del catálogo (2026-10-07):** 135 productos, 139 tarjetas (los
-productos cruzados salen en más de una sección), 199 piezas.
+**Tamaño del catálogo (2026-10-23):** 147 productos, 151 tarjetas (los
+productos cruzados salen en más de una sección), 219 piezas.
 
 | Categoría | Rótulo | Tarjetas |
 |---|---|---|
-| protagonista | Riders | 30 |
-| dispositivo | Drivers | 11 |
-| arma | Armas | 6 |
-| gimmick | Eggs & Buckles | 27 |
+| protagonista | Riders | 32 |
+| dispositivo | Drivers | 15 |
+| arma | Armas | 7 |
+| gimmick | Eggs & Buckles | 32 |
 | **ropa** | **Ropa** | **58** |
 | **extra** | **Extras** | **7** |
 
@@ -197,12 +197,21 @@ portada. Nunca una segunda página por producto: es una checklist.
   Rid A/B y Zeztz A/B (Feat. Zeztz). **EGZ2 (dic) solo tiene 4 tipos
   revelados** y aquí solo entran Jao y Vanken (los únicos con foto); Rid
   (con Rid Magnum, nº 11) y Maou (con Maou Blade, nº 12) esperan foto.
-- **Productos sin imagen retirados:** DX Legend Sets 03–05, Zodiac Weapons
-  02–03, 4 Eggs Pack de colores, Power Up (arma, set con Driver, TAF), TAF
-  Rival G, CD "One Shot" + juguete, *Uchusen* vol.195, face pouch y
-  SO-DO Rid/Maou EGZ2. Revisar tras la revelación oficial (esperada el 1-nov).
-  Sin contenido conocido, tampoco entran: DX Rider Eggs Set 03 y el libro
-  *MY-TH to Asobo!*.
+- **Productos sin imagen que siguen fuera** (no hay foto ni siquiera en
+  Bandai, LadyEve, Candy blog, X, Threads o TikTok; Bandai Toys y gashapon.jp
+  estaban en mantenimiento el 2026-10-23): GP Rider Eggs 03 (nov: Dragonfly,
+  Wizard, Ghost, G3, Birth, Mach), revista *Uchusen* vol.195, charms de crane
+  game, face pouch, SO-DO EGZ2 Rid y Maou, DX Rider Eggs Set 03 (contenido
+  sin revelar) y todo lo no oficial (Power Up, nuevo Rival Rider, TAF Rival G,
+  Zodiac Weapons Set 03 y lo de 2027). Revisar tras la revelación oficial
+  del 1-nov.
+- **Oficial nuevo agregado el 2026-10-23:** DX Legend Rider Eggs Set 03, 04 y
+  05; DX Zodiac Weapons Set 02; los 4 DX Expack de colores (Ika, Kingyo, Ebi,
+  Sazae Seed Eggs; las carpetas llevan la versión entre paréntesis porque un
+  nombre que termina en punto da 404); SO-DO EGZ2 Muton y Tigul; el libro
+  *MY-TH to Asobo!* (Ride Eggs 8 Special ver.); el CD "One Shot" + juguete
+  (THE RAMPAGE Seed Eggs, procedencia `avex`). SG Random Box 02 pasa al
+  9-nov y SO-DO EGZ2 al 14-dic (fechas oficiales).
 - **Daiza My-th Edition** está con fecha y precio N/D (solo hay listado de
   Tokullectibles).
 - **Peluches y acrílicos:** no se ha encontrado ninguno todavía.

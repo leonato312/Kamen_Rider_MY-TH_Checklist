@@ -688,7 +688,8 @@ const PROCEDENCIAS = {
   "crane":      { label:"Crane game" },
   "kodansha":   { label:"Kodansha" },
   "tokullectibles": { label:"Tokullectibles" },
-  "converge":   { label:"CONVERGE" }
+  "converge":   { label:"CONVERGE" },
+  "avex":       { label:"Avex" }
 };
 
 /* Registro de procedencias de GIMMICK (barra lateral): mas grueso que el de
@@ -962,7 +963,28 @@ const PIEZAS_CATALOG = [
   { id:"rider-myth-origin-sofv", name:"MY-TH Origin", categoria:"protagonista", procedencia:"sofv", subtipo:"rider", acabado:"estandar" },
   { id:"rider-myth-converge", name:"MY-TH (CONVERGE 31)", categoria:"protagonista", procedencia:"converge", subtipo:"rider", acabado:"estandar" },
   { id:"rider-maou-converge", name:"MAOU (CONVERGE 31)", categoria:"protagonista", procedencia:"converge", subtipo:"rider", acabado:"estandar" },
-  { id:"rider-rid-converge", name:"RID (CONVERGE 31)", categoria:"protagonista", procedencia:"converge", subtipo:"rider", acabado:"estandar" }
+  { id:"rider-rid-converge", name:"RID (CONVERGE 31)", categoria:"protagonista", procedencia:"converge", subtipo:"rider", acabado:"estandar" },
+
+  /* ---------- Oficial nuevo 2026-10-23 ---------- */
+  { id:"rider-muton-sodo2", name:"MUTON (EGZ2)", categoria:"protagonista", procedencia:"sodo", subtipo:"rider", acabado:"estandar" },
+  { id:"rider-tigul-sodo2", name:"TIGUL (EGZ2)", categoria:"protagonista", procedencia:"sodo", subtipo:"rider", acabado:"estandar" },
+  { id:"exaid-ride-eggs", name:"Ex-Aid Ride Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"legend-ride-eggs", acabado:"estandar" },
+  { id:"saber-ride-eggs", name:"Saber Ride Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"legend-ride-eggs", acabado:"estandar" },
+  { id:"kabuto-ride-eggs", name:"Kabuto Ride Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"legend-ride-eggs", acabado:"estandar" },
+  { id:"wizard-ride-eggs", name:"Wizard Ride Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"legend-ride-eggs", acabado:"estandar" },
+  { id:"decade-ride-eggs", name:"Decade Ride Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"legend-ride-eggs", acabado:"estandar" },
+  { id:"fourze-ride-eggs", name:"Fourze Ride Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"legend-ride-eggs", acabado:"estandar" },
+  { id:"arma-zodiac-set-02", name:"Zodiac Alliance Rider Weapons Set 02", categoria:"arma", procedencia:"dx", subtipo:"arma", acabado:"estandar" },
+  { id:"dev-expack-blue", name:"Expack Blue", categoria:"dispositivo", procedencia:"dx", subtipo:"accesorio", acabado:"estandar" },
+  { id:"ika-seed-eggs", name:"Ika Seed Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"seed-eggs", acabado:"estandar" },
+  { id:"dev-expack-red", name:"Expack Red", categoria:"dispositivo", procedencia:"dx", subtipo:"accesorio", acabado:"estandar" },
+  { id:"kingyo-seed-eggs", name:"Kingyo Seed Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"seed-eggs", acabado:"estandar" },
+  { id:"dev-expack-purple", name:"Expack Purple", categoria:"dispositivo", procedencia:"dx", subtipo:"accesorio", acabado:"estandar" },
+  { id:"ebi-seed-eggs", name:"Ebi Seed Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"seed-eggs", acabado:"estandar" },
+  { id:"dev-expack-yellow", name:"Expack Yellow", categoria:"dispositivo", procedencia:"dx", subtipo:"accesorio", acabado:"estandar" },
+  { id:"sazae-seed-eggs", name:"Sazae Seed Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"seed-eggs", acabado:"estandar" },
+  { id:"ride-eggs-8-special", name:"Ride Eggs 8 (Special ver.)", categoria:"gimmick", procedencia:"dx", subtipo:"ride-eggs", acabado:"special" },
+  { id:"rampage-seed-eggs", name:"THE RAMPAGE Seed Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"otros-eggs", acabado:"estandar" }
 ];
 
 /* Vistas derivadas. No reagrupan nada: solo filtran. */
@@ -2264,13 +2286,13 @@ const PRODUCTS = [
     contains:["gp-whale-seed-eggs","gp-fourze-seed-eggs","gp-drive-seed-eggs","gp-accel-seed-eggs","gp-meteor-seed-eggs","gp-close-seed-eggs"] },
 
   { id:"sg-random-box-02", title:"SG RIDER EGGS RANDOM BOX 02", procedencia:"sg-random", entrega:"garantizada",
-    date:"2026-11-15", dateExact:false, dateType:"release", price:594,
+    date:"2026-11-09", dateType:"release", price:594,
     img:"GIMMICK/SG RANDOM BOX/SG RIDER EGGS RANDOM BOX 02/00-thumb.webp",
     gallery:["GIMMICK/SG RANDOM BOX/SG RIDER EGGS RANDOM BOX 02/00.webp"],
     contains:["sg-ride-eggs-8","sg-ryuki-ride-eggs","sg-faiz-ride-eggs","sg-knight-seed-eggs","sg-gatack-seed-eggs","sg-tycoon-seed-eggs"] },
 
   { id:"sg-sodo2-jao", title:"SO-DO JAO (EGZ2)", procedencia:"sodo", entrega:"garantizada",
-    date:"2026-12-15", dateExact:false, dateType:"release", price:1298,
+    date:"2026-12-14", dateType:"release", price:1298,
     priceLabel:"¥649 por caja · tipos 1 y 2 (A y B)",
     img:"PROTAGONISTA/SO-DO/SO-DO JAO/00-thumb.webp",
     gallery:["PROTAGONISTA/SO-DO/SO-DO JAO/00.webp",
@@ -2281,7 +2303,7 @@ const PRODUCTS = [
     contains:["rider-jao-sodo2"] },
 
   { id:"sg-sodo2-vanken", title:"SO-DO VANKEN (EGZ2)", procedencia:"sodo", entrega:"garantizada",
-    date:"2026-12-15", dateExact:false, dateType:"release", price:1298,
+    date:"2026-12-14", dateType:"release", price:1298,
     priceLabel:"¥649 por caja · tipos 3 y 4 (A y B)",
     img:"PROTAGONISTA/SO-DO/SO-DO VANKEN/00-thumb.webp",
     gallery:["PROTAGONISTA/SO-DO/SO-DO VANKEN/00.webp",
@@ -2325,6 +2347,99 @@ const PRODUCTS = [
              "PROTAGONISTA/CONVERGE/CONVERGE KAMEN RIDER 31/02.webp",
              "PROTAGONISTA/CONVERGE/CONVERGE KAMEN RIDER 31/03.webp"],
     contains:["rider-myth-converge","rider-maou-converge","rider-rid-converge"] },
+
+  /* ================= Oficial nuevo 2026-10-23 ================= */
+  { id:"sg-sodo2-muton", title:"SO-DO MUTON (EGZ2)", procedencia:"sodo", entrega:"garantizada",
+    date:"2026-12-14", dateType:"release", price:1298,
+    priceLabel:"¥649 por caja · tipos 5 y 6 (A y B)",
+    img:"PROTAGONISTA/SO-DO/SO-DO MUTON/00-thumb.webp",
+    gallery:["PROTAGONISTA/SO-DO/SO-DO MUTON/00.webp",
+             "PROTAGONISTA/SO-DO/SO-DO MUTON/01.webp",
+             "PROTAGONISTA/SO-DO/SO-DO MUTON/02.webp",
+             "PROTAGONISTA/SO-DO/SO-DO MUTON/03.webp"],
+    contains:["rider-muton-sodo2"] },
+
+  { id:"sg-sodo2-tigul", title:"SO-DO TIGUL (EGZ2)", procedencia:"sodo", entrega:"garantizada",
+    date:"2026-12-14", dateType:"release", price:1298,
+    priceLabel:"¥649 por caja · tipos 7 y 8 (A y B)",
+    img:"PROTAGONISTA/SO-DO/SO-DO TIGUL/00-thumb.webp",
+    gallery:["PROTAGONISTA/SO-DO/SO-DO TIGUL/00.webp",
+             "PROTAGONISTA/SO-DO/SO-DO TIGUL/01.webp",
+             "PROTAGONISTA/SO-DO/SO-DO TIGUL/02.webp"],
+    contains:["rider-tigul-sodo2"] },
+
+  { id:"dx-legend-set-03", title:"DX LEGEND RIDER EGGS SET 03", procedencia:"dx", entrega:"garantizada",
+    date:"2026-11-07", dateType:"release", price:1540,
+    img:"GIMMICK/DX/DX LEGEND RIDER EGGS SET 03/00-thumb.webp",
+    gallery:["GIMMICK/DX/DX LEGEND RIDER EGGS SET 03/00.webp",
+             "GIMMICK/DX/DX LEGEND RIDER EGGS SET 03/01.webp",
+             "GIMMICK/DX/DX LEGEND RIDER EGGS SET 03/02.webp",
+             "GIMMICK/DX/DX LEGEND RIDER EGGS SET 03/03.webp",
+             "GIMMICK/DX/DX LEGEND RIDER EGGS SET 03/04.webp"],
+    contains:["exaid-ride-eggs","saber-ride-eggs"] },
+
+  { id:"dx-legend-set-04", title:"DX LEGEND RIDER EGGS SET 04", procedencia:"dx", entrega:"garantizada",
+    date:"2026-12-05", dateType:"release", price:1540,
+    img:"GIMMICK/DX/DX LEGEND RIDER EGGS SET 04/00-thumb.webp",
+    gallery:["GIMMICK/DX/DX LEGEND RIDER EGGS SET 04/00.webp"],
+    contains:["kabuto-ride-eggs","wizard-ride-eggs"] },
+
+  { id:"dx-legend-set-05", title:"DX LEGEND RIDER EGGS SET 05", procedencia:"dx", entrega:"garantizada",
+    date:"2026-12-05", dateType:"release", price:1540,
+    img:"GIMMICK/DX/DX LEGEND RIDER EGGS SET 05/00-thumb.webp",
+    gallery:["GIMMICK/DX/DX LEGEND RIDER EGGS SET 05/00.webp"],
+    contains:["decade-ride-eggs","fourze-ride-eggs"] },
+
+  { id:"dx-zodiac-weapons-02", title:"DX TWELVE ZODIAC ALLIANCE RIDER WEAPONS SET 02", procedencia:"dx", entrega:"garantizada",
+    date:"2026-11-07", dateType:"release", price:4400,
+    img:"ARMA/DX/DX TWELVE ZODIAC ALLIANCE RIDER WEAPONS SET 02/00-thumb.webp",
+    gallery:["ARMA/DX/DX TWELVE ZODIAC ALLIANCE RIDER WEAPONS SET 02/00.webp",
+             "ARMA/DX/DX TWELVE ZODIAC ALLIANCE RIDER WEAPONS SET 02/01.webp",
+             "ARMA/DX/DX TWELVE ZODIAC ALLIANCE RIDER WEAPONS SET 02/02.webp",
+             "ARMA/DX/DX TWELVE ZODIAC ALLIANCE RIDER WEAPONS SET 02/03.webp",
+             "ARMA/DX/DX TWELVE ZODIAC ALLIANCE RIDER WEAPONS SET 02/04.webp",
+             "ARMA/DX/DX TWELVE ZODIAC ALLIANCE RIDER WEAPONS SET 02/05.webp"],
+    contains:["arma-zodiac-set-02"] },
+
+  { id:"dx-expack-blue", title:"DX EXPACK (BLUE VER.)", procedencia:"dx", entrega:"garantizada",
+    date:"2026-11-14", dateType:"release", price:3080,
+    img:"DISPOSITIVO/DX/DX EXPACK (BLUE VER.)/00-thumb.webp",
+    gallery:["DISPOSITIVO/DX/DX EXPACK (BLUE VER.)/00.webp"],
+    contains:["dev-expack-blue","ika-seed-eggs"] },
+
+  { id:"dx-expack-red", title:"DX EXPACK (RED VER.)", procedencia:"dx", entrega:"garantizada",
+    date:"2026-11-14", dateType:"release", price:3080,
+    img:"DISPOSITIVO/DX/DX EXPACK (RED VER.)/00-thumb.webp",
+    gallery:["DISPOSITIVO/DX/DX EXPACK (RED VER.)/00.webp"],
+    contains:["dev-expack-red","kingyo-seed-eggs"] },
+
+  { id:"dx-expack-purple", title:"DX EXPACK (PURPLE VER.)", procedencia:"dx", entrega:"garantizada",
+    date:"2026-11-14", dateType:"release", price:3080,
+    img:"DISPOSITIVO/DX/DX EXPACK (PURPLE VER.)/00-thumb.webp",
+    gallery:["DISPOSITIVO/DX/DX EXPACK (PURPLE VER.)/00.webp"],
+    contains:["dev-expack-purple","ebi-seed-eggs"] },
+
+  { id:"dx-expack-yellow", title:"DX EXPACK (YELLOW VER.)", procedencia:"dx", entrega:"garantizada",
+    date:"2026-11-14", dateType:"release", price:3080,
+    img:"DISPOSITIVO/DX/DX EXPACK (YELLOW VER.)/00-thumb.webp",
+    gallery:["DISPOSITIVO/DX/DX EXPACK (YELLOW VER.)/00.webp"],
+    contains:["dev-expack-yellow","sazae-seed-eggs"] },
+
+  { id:"promo-asobo-book", title:"KAMEN RIDER MY-TH TO ASOBO! (KODANSHA, RIDE EGGS 8 SPECIAL VER.)", procedencia:"kodansha", entrega:"garantizada",
+    date:"2026-10-30", dateType:"release", price:2200,
+    img:"GIMMICK/KODANSHA/KAMEN RIDER MY-TH TO ASOBO/00-thumb.webp",
+    gallery:["GIMMICK/KODANSHA/KAMEN RIDER MY-TH TO ASOBO/00.webp",
+             "GIMMICK/KODANSHA/KAMEN RIDER MY-TH TO ASOBO/01.webp",
+             "GIMMICK/KODANSHA/KAMEN RIDER MY-TH TO ASOBO/02.webp",
+             "GIMMICK/KODANSHA/KAMEN RIDER MY-TH TO ASOBO/03.webp"],
+    contains:["ride-eggs-8-special"] },
+
+  { id:"promo-oneshot-cd-toy", title:"THEME SONG CD ONE SHOT (CD + TOY, THE RAMPAGE SEED EGGS)", procedencia:"avex", entrega:"garantizada",
+    date:"2026-11-04", dateType:"release", price:4730,
+    img:"GIMMICK/AVEX/THEME SONG CD ONE SHOT CD+TOY/00-thumb.webp",
+    gallery:["GIMMICK/AVEX/THEME SONG CD ONE SHOT CD+TOY/00.webp",
+             "GIMMICK/AVEX/THEME SONG CD ONE SHOT CD+TOY/01.webp"],
+    contains:["rampage-seed-eggs"] },
 ];
 
 PRODUCTS.forEach(p => { p.month = p.date.slice(0,7); });
