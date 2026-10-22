@@ -31,6 +31,15 @@ El estado de una tarjeta solo alimenta esa barra lateral si su `contains`
 trae una pieza de gimmick -piezaEstado() no distingue por categoria, nunca
 lo hizo-, asi que marcar una TAF sin gimmick de propina no mueve ningun
 contador de Eggs.
+
+Ropa y Extras (2026-10-07): dos categorias nuevas al final del catalogo
+(gimmick > ropa > extra), a peticion expresa. Ropa es ampliacion propia de
+Myth: la arquitectura solo trae `extra`, asi que audit_maestro.py de este
+repositorio acepta `ropa` y esa es la unica herramienta tocada. Un producto
+por diseno, color o talla que se compra por separado. Las camisetas Hero y los
+trainers de Shimamura salieron de GIMMICK/PROMOCIONALES a ROPA; sus ids
+(`promo-hero-tshirt`, `promo-shimamura-trainer`) se conservan en el primer
+diseno para no borrar el estado guardado de los visitantes.
 """
 
 # ---------------------------------------------------------------- IDENTIDAD
@@ -53,6 +62,7 @@ ROTULOS = {
     'arma':         'Armas',
     'gimmick':      'Eggs',
     'aparicion':    'Apariciones',
+    'ropa':         'Ropa',        # ampliacion propia de Myth; va antes de Extras
     'extra':        'Extras',
 }
 
@@ -113,6 +123,81 @@ CARPETA = {
     # ---- GP (gashapon oficial, tirada individual -- ver PROCEDENCIAS_USADAS)
     'gp-rider-eggs-01': 'GIMMICK/GP/GP RIDER EGGS 01',
 
+    # ---- ROPA Y EXTRAS (un producto por diseno; ver docstring)
+    'promo-hero-tshirt': 'ROPA/PREMIUM BANDAI/HERO T-SHIRT KAMEN RIDER MY-TH (HIBIKI RIDE EGGS VER.)',
+    'ropa-tee-maou': 'ROPA/PREMIUM BANDAI/HERO T-SHIRT KAMEN RIDER MAOU (HIBIKI RIDE EGGS VER.)',
+    'ropa-tee-rid': 'ROPA/PREMIUM BANDAI/HERO T-SHIRT KAMEN RIDER RID (HIBIKI RIDE EGGS VER.)',
+    'ropa-tee-tigul': 'ROPA/PREMIUM BANDAI/HERO T-SHIRT KAMEN RIDER TIGUL (HIBIKI RIDE EGGS VER.)',
+    'ropa-tee-datt': 'ROPA/PREMIUM BANDAI/HERO T-SHIRT KAMEN RIDER DATT (HIBIKI RIDE EGGS VER.)',
+    'ropa-tee-jao': 'ROPA/PREMIUM BANDAI/HERO T-SHIRT KAMEN RIDER JAO (HIBIKI RIDE EGGS VER.)',
+    'ropa-tee-muton': 'ROPA/PREMIUM BANDAI/HERO T-SHIRT KAMEN RIDER MUTON (HIBIKI RIDE EGGS VER.)',
+    'ropa-tee-kei': 'ROPA/PREMIUM BANDAI/HERO T-SHIRT KAMEN RIDER KEI (HIBIKI RIDE EGGS VER.)',
+    'ropa-tee-vanken': 'ROPA/PREMIUM BANDAI/HERO T-SHIRT KAMEN RIDER VANKEN (HIBIKI RIDE EGGS VER.)',
+    'ropa-tee-hibiki': 'ROPA/PREMIUM BANDAI/HERO T-SHIRT KAMEN RIDER HIBIKI (HIBIKI RIDE EGGS VER.)',
+    'promo-shimamura-trainer': 'ROPA/SHIMAMURA/SHIMAMURA KIDS TRAINER KAMEN RIDER MY-TH (BLACK)',
+    'ropa-shimamura-trainer-allover': 'ROPA/SHIMAMURA/SHIMAMURA KIDS TRAINER KAMEN RIDER MY-TH (ALLOVER RIDERS)',
+    'ropa-shimamura-trainer-group': 'ROPA/SHIMAMURA/SHIMAMURA KIDS TRAINER KAMEN RIDER MY-TH (GROUP RIDERS)',
+    'ropa-shimamura-mens-reiwa': 'ROPA/SHIMAMURA/SHIMAMURA MEN'S TRAINER KAMEN RIDER REIWA RIDERS (ZERO-ONE TO MY-TH)',
+    'ropa-shimamura-parka-blue': 'ROPA/SHIMAMURA/SHIMAMURA KIDS PULL PARKA KAMEN RIDER MY-TH (BLUE)',
+    'ropa-shimamura-parka-orange': 'ROPA/SHIMAMURA/SHIMAMURA KIDS PULL PARKA KAMEN RIDER MY-TH (ORANGE)',
+    'ropa-shimamura-parka-purple': 'ROPA/SHIMAMURA/SHIMAMURA KIDS PULL PARKA KAMEN RIDER MY-TH (PURPLE)',
+    'ropa-shimamura-parka-red': 'ROPA/SHIMAMURA/SHIMAMURA KIDS PULL PARKA KAMEN RIDER MY-TH (RED)',
+    'ropa-shimamura-parka-grey': 'ROPA/SHIMAMURA/SHIMAMURA KIDS PULL PARKA KAMEN RIDER MY-TH (GREY)',
+    'ropa-tee-nezumi': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH NEZUMI-SAN NI NAARE T-SHIRT (VINTAGE)',
+    'ropa-tee-silk': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH SILK-PRINT T-SHIRT',
+    'ropa-tee-datt-meroi': 'ROPA/PREMIUM BANDAI/KAMEN RIDER DATT CHO MEROI T-SHIRT',
+    'ropa-shirt-sora-blue': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH X H.NAOTO SORA OTOZUMI SHIRT (LIGHT BLUE)',
+    'ropa-shirt-sora-yellow': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH X H.NAOTO SORA OTOZUMI SHIRT (YELLOW)',
+    'ropa-shirt-sora-oversize': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH SORA OTOZUMI IMAGE OVERSIZE SHIRT (ADULT)',
+    'ropa-shirt-sora-kids': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH SORA OTOZUMI IMAGE SHIRT WITH MINI TIE (KIDS)',
+    'ropa-apron-collar': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH X H.NAOTO SORA OTOZUMI COLLARED APRON',
+    'ropa-apron-waist': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH X H.NAOTO SORA OTOZUMI WAIST APRON',
+    'ropa-tie-black': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH X H.NAOTO SORA OTOZUMI TIE (BLACK)',
+    'ropa-tie-yellow': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH X H.NAOTO SORA OTOZUMI TIE (YELLOW)',
+    'ropa-ring-maou-eye': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MAOU CAT EYE RING',
+    'ropa-ring-maou-pinky': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MAOU CAT PINKY RING',
+    'ropa-ring-datt': 'ROPA/PREMIUM BANDAI/KAMEN RIDER DATT RABBIT RING',
+    'ropa-ring-jao': 'ROPA/PREMIUM BANDAI/KAMEN RIDER JAO SNAKE RING',
+    'ropa-bag-backpack': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH SORA OTOZUMI BACKPACK',
+    'ropa-bag-tote': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH NEZUMI-SAN NI NAARE TOTE BAG',
+    'ropa-muffler-towel': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH NEZUMI-SAN NI NAARE MUFFLER TOWEL',
+    'ropa-cape-cat': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC ALLIANCE CAPE-STYLE JACKET (CAT)',
+    'ropa-cape-tiger': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC ALLIANCE CAPE-STYLE JACKET (TIGER)',
+    'ropa-cape-rabbit': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC ALLIANCE CAPE-STYLE JACKET (RABBIT)',
+    'ropa-cape-dragon': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC ALLIANCE CAPE-STYLE JACKET (DRAGON)',
+    'ropa-cape-snake': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC ALLIANCE CAPE-STYLE JACKET (SNAKE)',
+    'ropa-cape-sheep': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC ALLIANCE CAPE-STYLE JACKET (SHEEP)',
+    'ropa-cape-monkey': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC ALLIANCE CAPE-STYLE JACKET (MONKEY)',
+    'ropa-cape-rooster': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC ALLIANCE CAPE-STYLE JACKET (ROOSTER)',
+    'ropa-cape-dog': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC ALLIANCE CAPE-STYLE JACKET (DOG)',
+    'ropa-patch-cat': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC EMBLEM PATCH SET OF 3 (CAT)',
+    'ropa-patch-ox': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC EMBLEM PATCH SET OF 3 (OX)',
+    'ropa-patch-tiger': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC EMBLEM PATCH SET OF 3 (TIGER)',
+    'ropa-patch-rabbit': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC EMBLEM PATCH SET OF 3 (RABBIT)',
+    'ropa-patch-dragon': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC EMBLEM PATCH SET OF 3 (DRAGON)',
+    'ropa-patch-snake': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC EMBLEM PATCH SET OF 3 (SNAKE)',
+    'ropa-patch-horse': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC EMBLEM PATCH SET OF 3 (HORSE)',
+    'ropa-patch-sheep': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC EMBLEM PATCH SET OF 3 (SHEEP)',
+    'ropa-patch-monkey': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC EMBLEM PATCH SET OF 3 (MONKEY)',
+    'ropa-patch-rooster': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC EMBLEM PATCH SET OF 3 (ROOSTER)',
+    'ropa-patch-dog': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC EMBLEM PATCH SET OF 3 (DOG)',
+    'ropa-patch-boar': 'ROPA/PREMIUM BANDAI/KAMEN RIDER MY-TH ZODIAC EMBLEM PATCH SET OF 3 (BOAR)',
+    'extra-zodiac-clock': 'EXTRA/PREMIUM BANDAI/KAMEN RIDER MY-TH X HGDG ZODIAC WALL CLOCK',
+    'extra-belt-daiza': 'EXTRA/TOKULLECTIBLES/KAMEN RIDER BELT DISPLAY DAIZA MY-TH EDITION',
+    'extra-kodansha-drill': 'EXTRA/KODANSHA/KAMEN RIDER MY-TH MOJI KAZU CHIE DRILL (KODANSHA)',
+    'extra-mejirushi': 'EXTRA/GP/GP KAMEN RIDER MY-TH MEJIRUSHI ACCESSORY',
+    'extra-mejirushi-5': 'EXTRA/GP/GP KAMEN RIDER SERIES MEJIRUSHI ACCESSORY 5 (MY-TH PIECES)',
+    'extra-visual-art': 'EXTRA/GP/GP KAMEN RIDER SERIES VISUAL ART COLLECTION (MY-TH PIECES)',
+    'extra-pkg-charm-2': 'EXTRA/SOFT VINYL/SOFT VINYL PACKAGE CHARM 2',
+    'gp-rider-eggs-02': 'GIMMICK/GP/GP RIDER EGGS 02',
+    'sg-random-box-02': 'GIMMICK/SG RANDOM BOX/SG RIDER EGGS RANDOM BOX 02',
+    'sg-sodo2-jao': 'PROTAGONISTA/SO-DO/SO-DO JAO',
+    'sg-sodo2-vanken': 'PROTAGONISTA/SO-DO/SO-DO VANKEN',
+    'gp-ride-gear-collection': 'PROTAGONISTA/GP/GP KAMEN RIDER MY-TH RIDE GEAR COLLECTION',
+    'gp-hg-legend-06': 'PROTAGONISTA/GP/GP HG LEGEND RIDERS VOL 6',
+    'sv-myth-origin': 'PROTAGONISTA/SOFT VINYL/RIDER HERO SERIES KAMEN RIDER MY-TH (ORIGIN)',
+    'converge-31': 'PROTAGONISTA/CONVERGE/CONVERGE KAMEN RIDER 31',
+
     # ---- DX
     'dx-myth-driver':          'DISPOSITIVO/DX/DX MY-TH DRIVER',
     'dx-myth-driver-rid-set':  'DISPOSITIVO/DX/DX MY-TH DRIVER KAMEN RIDER MY-TH & RID SET',
@@ -163,14 +248,10 @@ SUELTO = {
         'GIMMICK/PROMOCIONALES/HEART KAMEN RIDER MY-TH BOOTS SNACK SET-Myth Seed Eggs (Christmas ver.).jpg',
     'promo-telemaga-gaim':
         'GIMMICK/PROMOCIONALES/TELEVI MAGAZINE WINTER-Gaim Ride Eggs.jpg',
-    'promo-hero-tshirt':
-        'GIMMICK/PROMOCIONALES/HERO T-SHIRT KAMEN RIDER MY-TH-Hibiki Ride Eggs.jpg',
     'promo-hedgehog-campaign':
         'GIMMICK/PROMOCIONALES/HEDGEHOG SEED EGGS GET CAMPAIGN-Hedgehog Seed Eggs.jpg',
     'promo-kabuto20th-set':
         'GIMMICK/PROMOCIONALES/DX LEGEND RIDER EGGS KABUTO 20TH SET-Kabuto 20th Seed Eggs, Hercules Beetle Seed Eggs.jpg',
-    'promo-shimamura-trainer':
-        'GIMMICK/PROMOCIONALES/SHIMAMURA KIDS TRAINER KAMEN RIDER MY-TH-Hibiki Ride Eggs.jpg',
     'promo-super-terebikun':
         'GIMMICK/PROMOCIONALES/SUPER TEREBI-KUN-Ride Eggs 6 (Special ver.).jpg',
     'promo-telemaga-geats':
@@ -204,6 +285,7 @@ PALETA = {
     'dispositivo':  '#e8c26a',
     'arma':         '#d98cf0',
     'aparicion':    '#9b8fb0',
+    'ropa':         '#e8a07a',
     'extra':        '#8a8a8a',
 }
 
@@ -216,4 +298,5 @@ PROCEDENCIAS_USADAS = [
     'sodo', 'sg-kit', 'sg-random',
     'dx', 'dx-random', 'buckles',
     'promo', 'gp',
+    'pbandai', 'shimamura', 'crane', 'kodansha', 'tokullectibles', 'converge',   # Ropa, Extras y nuevos
 ]

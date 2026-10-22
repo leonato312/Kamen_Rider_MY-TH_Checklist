@@ -40,9 +40,11 @@ def flag(sev, donde, motivo):
 # CONSTANTES DE LA ARQUITECTURA
 # ---------------------------------------------------------------------------
 
-# Las 7 categorias, en orden. El rotulo cambia por serie; la clave no.
+# Las 7 categorias de la arquitectura, en orden, MAS `ropa`: ampliacion propia
+# de Myth (decision del usuario, 2026-10), que va despues de Gimmicks/Apariciones
+# y antes de Extras. El rotulo cambia por serie; la clave no.
 CATEGORIAS = ['protagonista', 'dispositivo', 'mecha', 'arma',
-              'gimmick', 'aparicion', 'extra']
+              'gimmick', 'aparicion', 'ropa', 'extra']
 
 # Categorias que NO se pueden omitir.
 OBLIGATORIAS = ['protagonista']
@@ -285,7 +287,7 @@ raiz = sorted(d for d in os.listdir(BASE)
 # procedencia. Ni la categoria ni la procedencia llevan prefijo numerico: eso
 # fue el canal, y ya no existe en ningun nivel (ni render, ni disco).
 CATEGORIA_FOLDER = {'PROTAGONISTA', 'DISPOSITIVO', 'MECHA', 'ARMA', 'GIMMICK',
-                     'APARICION', 'EXTRA'}
+                     'APARICION', 'ROPA', 'EXTRA'}
 for d in raiz:
     if re.match(r'^\d+-', d):
         flag('ALTO', d + '/',
