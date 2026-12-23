@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -685,6 +685,7 @@ const PROCEDENCIAS = {
      del registro para que dentro de cada categoria queden detras de las lineas. */
   "pbandai":    { label:"Premium Bandai" },
   "shimamura":  { label:"Shimamura" },
+  "abcmart":    { label:"ABC-MART" },
   "crane":      { label:"Crane game" },
   "kodansha":   { label:"Kodansha" },
   "tokullectibles": { label:"Tokullectibles" },
@@ -896,6 +897,10 @@ const PIEZAS_CATALOG = [
   { id:"pz-ropa-tee-vanken", name:"Hero T-Shirt VANKEN", categoria:"ropa", procedencia:"pbandai", subtipo:"camiseta", acabado:"estandar" },
   { id:"pz-ropa-tee-hibiki", name:"Hero T-Shirt HIBIKI", categoria:"ropa", procedencia:"pbandai", subtipo:"camiseta", acabado:"estandar" },
   { id:"pz-promo-shimamura-trainer", name:"Shimamura Kids Trainer (Black)", categoria:"ropa", procedencia:"shimamura", subtipo:"trainer", acabado:"estandar" },
+  { id:"kiba-ride-eggs", name:"Kiba Ride Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"legend-ride-eggs", acabado:"estandar" },
+  { id:"pz-abcmart-hawkins-myth", name:"Hawkins Mach GT MY-TH (zapatillas)", categoria:"ropa", procedencia:"abcmart", subtipo:"calzado", acabado:"estandar" },
+  { id:"pz-abcmart-hawkins-maou", name:"Hawkins Mach GT MAOU (zapatillas)", categoria:"ropa", procedencia:"abcmart", subtipo:"calzado", acabado:"estandar" },
+  { id:"pz-abcmart-hawkins-rid", name:"Hawkins Mach GT RID (zapatillas)", categoria:"ropa", procedencia:"abcmart", subtipo:"calzado", acabado:"estandar" },
   { id:"pz-ropa-shimamura-trainer-allover", name:"Shimamura Kids Trainer (Allover Riders)", categoria:"ropa", procedencia:"shimamura", subtipo:"trainer", acabado:"estandar" },
   { id:"pz-ropa-shimamura-trainer-group", name:"Shimamura Kids Trainer (Group Riders)", categoria:"ropa", procedencia:"shimamura", subtipo:"trainer", acabado:"estandar" },
   { id:"pz-ropa-shimamura-mens-reiwa", name:"SHIMAMURA MEN'S TRAINER KAMEN RIDER REIWA RIDERS (ZERO-ONE TO MY-TH)", categoria:"ropa", procedencia:"shimamura", subtipo:"trainer", acabado:"estandar" },
@@ -1510,8 +1515,11 @@ const PRODUCTS = [
   { id:"promo-telemaga-gaim", title:"TELEVI MAGAZINE WINTER 2026 (Gaim Ride Eggs)",
     procedencia:"promo", entrega:"garantizada",
     date:"2026-11-27", dateType:"release", price:2200,
-    img:"GIMMICK/PROMOCIONALES/TELEVI MAGAZINE WINTER-Gaim Ride Eggs-thumb.webp",
-    gallery:["GIMMICK/PROMOCIONALES/TELEVI MAGAZINE WINTER-Gaim Ride Eggs.webp"],
+    img:"GIMMICK/PROMOCIONALES/TELEVI MAGAZINE WINTER-GAIM RIDE EGGS/00-thumb.webp",
+    gallery:["GIMMICK/PROMOCIONALES/TELEVI MAGAZINE WINTER-GAIM RIDE EGGS/00.webp",
+             "GIMMICK/PROMOCIONALES/TELEVI MAGAZINE WINTER-GAIM RIDE EGGS/01.webp",
+             "GIMMICK/PROMOCIONALES/TELEVI MAGAZINE WINTER-GAIM RIDE EGGS/02.webp",
+             "GIMMICK/PROMOCIONALES/TELEVI MAGAZINE WINTER-GAIM RIDE EGGS/03.webp"],
     contains:["gaim-ride-eggs"] },
 
   /* Campaña oficial de Bandai (no bono de una tienda sola): comprar CUALQUIERA
@@ -2573,6 +2581,37 @@ const PRODUCTS = [
              "GIMMICK/DX RANDOM BOX/DX RIDER EGGS RANDOM BOX 03/02.webp",
              "GIMMICK/DX RANDOM BOX/DX RIDER EGGS RANDOM BOX 03/03.webp"],
     contains:["ride-eggs-7-special","crane-seed-eggs","hippo-seed-eggs","spider-seed-eggs","goat-seed-eggs","crayfish-seed-eggs"] },
+
+  /* ABC-MART x HAWKINS Mach GT (kids), 21-dic: cada color lleva de regalo el DX Kiba Ride Eggs. Fotos oficiales de la nota de prensa. */
+  { id:"ropa-abcmart-hawkins-myth", title:"HAWKINS MACH GT KAMEN RIDER MY-TH (KIBA RIDE EGGS VER.)", procedencia:"abcmart", entrega:"garantizada",
+    date:"2026-12-21", dateType:"release", price:7590,
+    img:"ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER MY-TH (KIBA RIDE EGGS VER.)/00-thumb.webp",
+    gallery:["ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER MY-TH (KIBA RIDE EGGS VER.)/00.webp",
+             "ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER MY-TH (KIBA RIDE EGGS VER.)/01.webp",
+             "ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER MY-TH (KIBA RIDE EGGS VER.)/02.webp",
+             "ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER MY-TH (KIBA RIDE EGGS VER.)/03.webp",
+             "ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER MY-TH (KIBA RIDE EGGS VER.)/04.webp"],
+    contains:["pz-abcmart-hawkins-myth","kiba-ride-eggs"] },
+
+  { id:"ropa-abcmart-hawkins-maou", title:"HAWKINS MACH GT KAMEN RIDER MAOU (KIBA RIDE EGGS VER.)", procedencia:"abcmart", entrega:"garantizada",
+    date:"2026-12-21", dateType:"release", price:7590,
+    img:"ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER MAOU (KIBA RIDE EGGS VER.)/00-thumb.webp",
+    gallery:["ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER MAOU (KIBA RIDE EGGS VER.)/00.webp",
+             "ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER MAOU (KIBA RIDE EGGS VER.)/01.webp",
+             "ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER MAOU (KIBA RIDE EGGS VER.)/02.webp",
+             "ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER MAOU (KIBA RIDE EGGS VER.)/03.webp",
+             "ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER MAOU (KIBA RIDE EGGS VER.)/04.webp"],
+    contains:["pz-abcmart-hawkins-maou","kiba-ride-eggs"] },
+
+  { id:"ropa-abcmart-hawkins-rid", title:"HAWKINS MACH GT KAMEN RIDER RID (KIBA RIDE EGGS VER.)", procedencia:"abcmart", entrega:"garantizada",
+    date:"2026-12-21", dateType:"release", price:7590,
+    img:"ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER RID (KIBA RIDE EGGS VER.)/00-thumb.webp",
+    gallery:["ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER RID (KIBA RIDE EGGS VER.)/00.webp",
+             "ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER RID (KIBA RIDE EGGS VER.)/01.webp",
+             "ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER RID (KIBA RIDE EGGS VER.)/02.webp",
+             "ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER RID (KIBA RIDE EGGS VER.)/03.webp",
+             "ROPA/ABC-MART/HAWKINS MACH GT KAMEN RIDER RID (KIBA RIDE EGGS VER.)/04.webp"],
+    contains:["pz-abcmart-hawkins-rid","kiba-ride-eggs"] },
 ];
 
 PRODUCTS.forEach(p => { p.month = p.date.slice(0,7); });
