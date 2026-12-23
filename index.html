@@ -845,6 +845,12 @@ const PIEZAS_CATALOG = [
   { id:"giraffe-seed-eggs",       name:"Giraffe Seed Eggs",             categoria:"gimmick",      procedencia:"dx",     subtipo:"seed-eggs",         acabado:"estandar" },
   { id:"gorilla-seed-eggs",       name:"Gorilla Seed Eggs",             categoria:"gimmick",      procedencia:"dx",     subtipo:"seed-eggs",         acabado:"estandar" },
   { id:"reindeer-seed-eggs",      name:"Reindeer Seed Eggs",            categoria:"gimmick",      procedencia:"dx",     subtipo:"seed-eggs",         acabado:"estandar" },
+  { id:"ride-eggs-7-special", name:"Ride Eggs 7 (Special ver.)", categoria:"gimmick", procedencia:"dx", subtipo:"ride-eggs", acabado:"special" },
+  { id:"crane-seed-eggs", name:"Crane Seed Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"seed-eggs", acabado:"estandar" },
+  { id:"hippo-seed-eggs", name:"Hippo Seed Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"seed-eggs", acabado:"estandar" },
+  { id:"spider-seed-eggs", name:"Spider Seed Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"seed-eggs", acabado:"estandar" },
+  { id:"goat-seed-eggs", name:"Goat Seed Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"seed-eggs", acabado:"estandar" },
+  { id:"crayfish-seed-eggs", name:"Crayfish Seed Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"seed-eggs", acabado:"estandar" },
   { id:"penguin-seed-eggs",       name:"Penguin Seed Eggs",             categoria:"gimmick",      procedencia:"dx",     subtipo:"seed-eggs",         acabado:"estandar" },
   { id:"panda-seed-eggs",         name:"Panda Seed Eggs",               categoria:"gimmick",      procedencia:"dx",     subtipo:"seed-eggs",         acabado:"estandar" },
   { id:"pillbug-seed-eggs",       name:"Pillbug Seed Eggs",             categoria:"gimmick",      procedencia:"dx",     subtipo:"seed-eggs",         acabado:"estandar" },
@@ -2557,6 +2563,16 @@ const PRODUCTS = [
              "PROTAGONISTA/SO-DO/SO-DO MY-TH DRAGON RISING/03.webp",
              "PROTAGONISTA/SO-DO/SO-DO MY-TH DRAGON RISING/04.webp"],
     contains:["rider-myth-dragon-sodo2"] },
+
+  /* Random Box 03: fotos oficiales de Bandai Toys (item 01_21425). Salida 26-dic. */
+  { id:"dx-random-box-03", title:"DX RIDER EGGS RANDOM BOX 03", procedencia:"dx-random", entrega:"garantizada",
+    date:"2026-12-26", dateType:"release", price:770,
+    img:"GIMMICK/DX RANDOM BOX/DX RIDER EGGS RANDOM BOX 03/00-thumb.webp",
+    gallery:["GIMMICK/DX RANDOM BOX/DX RIDER EGGS RANDOM BOX 03/00.webp",
+             "GIMMICK/DX RANDOM BOX/DX RIDER EGGS RANDOM BOX 03/01.webp",
+             "GIMMICK/DX RANDOM BOX/DX RIDER EGGS RANDOM BOX 03/02.webp",
+             "GIMMICK/DX RANDOM BOX/DX RIDER EGGS RANDOM BOX 03/03.webp"],
+    contains:["ride-eggs-7-special","crane-seed-eggs","hippo-seed-eggs","spider-seed-eggs","goat-seed-eggs","crayfish-seed-eggs"] },
 ];
 
 PRODUCTS.forEach(p => { p.month = p.date.slice(0,7); });
