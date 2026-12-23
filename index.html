@@ -742,6 +742,7 @@ const PIEZAS_CATALOG = [
      Vinyl no da MY-TH por hecho porque tenga el TAF ---------- */
   { id:"rider-myth-taf",          name:"MY-TH",                         categoria:"protagonista", procedencia:"taf",    subtipo:"rider",             acabado:"estandar" },
   { id:"rider-myth-sofv",         name:"MY-TH",                         categoria:"protagonista", procedencia:"sofv",   subtipo:"rider",             acabado:"estandar" },
+  { id:"rider-myth-dragon-sofv", name:"MY-TH Dragon Rising", categoria:"protagonista", procedencia:"sofv", subtipo:"rider", acabado:"estandar" },
   { id:"rider-myth-sodo",         name:"MY-TH",                         categoria:"protagonista", procedencia:"sodo",   subtipo:"rider",             acabado:"estandar" },
   { id:"rider-myth-sg-kit",       name:"MY-TH",                         categoria:"protagonista", procedencia:"sg-kit", subtipo:"rider",             acabado:"estandar" },
   { id:"rider-maou-taf",          name:"MAOU",                          categoria:"protagonista", procedencia:"taf",    subtipo:"rider",             acabado:"estandar" },
@@ -763,6 +764,8 @@ const PIEZAS_CATALOG = [
   { id:"rider-vanken-taf",        name:"VANKEN",                        categoria:"protagonista", procedencia:"taf",    subtipo:"rider",             acabado:"estandar" },
   { id:"rider-kei-taf",           name:"KEI",                           categoria:"protagonista", procedencia:"taf",    subtipo:"rider",             acabado:"estandar" },
   { id:"rider-tigul-taf",         name:"TIGUL",                         categoria:"protagonista", procedencia:"taf",    subtipo:"rider",             acabado:"estandar" },
+  { id:"rider-myth-dragon-taf", name:"MY-TH Dragon Rising", categoria:"protagonista", procedencia:"taf", subtipo:"rider", acabado:"estandar" },
+  { id:"rider-valz-taf", name:"VALZ", categoria:"protagonista", procedencia:"taf", subtipo:"rider", acabado:"estandar" },
 
   /* ---------- DISPOSITIVO · Drivers. Un solo cinturon, tres presentaciones.
      Las cajas DX que lo incluyen no lo declaran: ya lo cubren por `reemplaza` ---------- */
@@ -785,6 +788,7 @@ const PIEZAS_CATALOG = [
   { id:"arma-dog-gun-dx",         name:"Dog Gun",                       categoria:"arma",         procedencia:"dx",     subtipo:"arma",              acabado:"estandar" },
   { id:"arma-magnum-rid-dx",      name:"Rid Magnum",                    categoria:"arma",         procedencia:"dx",     subtipo:"arma",              acabado:"estandar" },
   { id:"arma-maou-blade-dx",      name:"Maou Blade",                    categoria:"arma",         procedencia:"dx",     subtipo:"arma",              acabado:"estandar" },
+  { id:"arma-x-rise-slasher-dx", name:"X-Rise Slasher", categoria:"arma", procedencia:"dx", subtipo:"arma", acabado:"estandar" },
 
   /* ---------- GIMMICK · Eggs. Cada acabado es una fila propia ---------- */
   /* -- DX · Ride Eggs numerados -- */
@@ -801,6 +805,9 @@ const PIEZAS_CATALOG = [
   { id:"ride-eggs-10",            name:"Ride Eggs 10",                  categoria:"gimmick",      procedencia:"dx",     subtipo:"ride-eggs",         acabado:"estandar" },
   { id:"ride-eggs-11",            name:"Ride Eggs 11",                  categoria:"gimmick",      procedencia:"dx",     subtipo:"ride-eggs",         acabado:"estandar" },
   { id:"ride-eggs-11-special",    name:"Ride Eggs 11 (Special ver.)",   categoria:"gimmick",      procedencia:"dx",     subtipo:"ride-eggs",         acabado:"special" },
+  { id:"ride-eggs-5", name:"Ride Eggs 5", categoria:"gimmick", procedencia:"dx", subtipo:"ride-eggs", acabado:"estandar" },
+  { id:"ride-eggs-7", name:"Ride Eggs 7", categoria:"gimmick", procedencia:"dx", subtipo:"ride-eggs", acabado:"estandar" },
+  { id:"tom-jerry-ride-eggs", name:"Tom & Jerry Ride Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"ride-eggs", acabado:"estandar" },
   /* -- DX · Legend Ride Eggs -- */
   { id:"kuuga-ride-eggs",         name:"Kuuga Ride Eggs",               categoria:"gimmick",      procedencia:"dx",     subtipo:"legend-ride-eggs",  acabado:"estandar" },
   { id:"ooz-ride-eggs",           name:"Ooz Ride Eggs",                 categoria:"gimmick",      procedencia:"dx",     subtipo:"legend-ride-eggs",  acabado:"estandar" },
@@ -811,6 +818,7 @@ const PIEZAS_CATALOG = [
   { id:"gotchard-ride-eggs",      name:"Gotchard Ride Eggs",            categoria:"gimmick",      procedencia:"dx",     subtipo:"legend-ride-eggs",  acabado:"estandar" },
   { id:"build-ride-eggs",         name:"Build Ride Eggs",               categoria:"gimmick",      procedencia:"dx",     subtipo:"legend-ride-eggs",  acabado:"estandar" },
   { id:"faiz-ride-eggs",          name:"Faiz Ride Eggs",                categoria:"gimmick",      procedencia:"dx",     subtipo:"legend-ride-eggs",  acabado:"estandar" },
+  { id:"w-ride-eggs", name:"W Ride Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"legend-ride-eggs", acabado:"estandar" },
   { id:"geats-ride-eggs",         name:"Geats Ride Eggs",               categoria:"gimmick",      procedencia:"dx",     subtipo:"legend-ride-eggs",  acabado:"estandar" },
   { id:"gaim-ride-eggs",          name:"Gaim Ride Eggs",                categoria:"gimmick",      procedencia:"dx",     subtipo:"legend-ride-eggs",  acabado:"estandar" },
   { id:"hibiki-ride-eggs",        name:"Hibiki Ride Eggs",              categoria:"gimmick",      procedencia:"dx",     subtipo:"legend-ride-eggs",  acabado:"estandar" },
@@ -827,6 +835,8 @@ const PIEZAS_CATALOG = [
   { id:"zou-seed-eggs",           name:"Zou Seed Eggs",                 categoria:"gimmick",      procedencia:"dx",     subtipo:"seed-eggs",         acabado:"estandar" },
   { id:"owl-seed-eggs",           name:"Owl Seed Eggs",                 categoria:"gimmick",      procedencia:"dx",     subtipo:"seed-eggs",         acabado:"estandar" },
   { id:"taka-seed-eggs",          name:"Taka Seed Eggs",                categoria:"gimmick",      procedencia:"dx",     subtipo:"seed-eggs",         acabado:"estandar" },
+  { id:"bat-seed-eggs", name:"Bat Seed Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"seed-eggs", acabado:"estandar" },
+  { id:"taffy-seed-eggs", name:"Taffy Seed Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"seed-eggs", acabado:"estandar" },
   { id:"stag-beetle-seed-eggs",   name:"Stag Beetle Seed Eggs",         categoria:"gimmick",      procedencia:"dx",     subtipo:"seed-eggs",         acabado:"estandar" },
   { id:"crocodile-seed-eggs",     name:"Crocodile Seed Eggs",           categoria:"gimmick",      procedencia:"dx",     subtipo:"seed-eggs",         acabado:"estandar" },
   { id:"chameleon-seed-eggs",     name:"Chameleon Seed Eggs",           categoria:"gimmick",      procedencia:"dx",     subtipo:"seed-eggs",         acabado:"estandar" },
@@ -968,6 +978,8 @@ const PIEZAS_CATALOG = [
   /* ---------- Oficial nuevo 2026-10-23 ---------- */
   { id:"rider-muton-sodo2", name:"MUTON (EGZ2)", categoria:"protagonista", procedencia:"sodo", subtipo:"rider", acabado:"estandar" },
   { id:"rider-tigul-sodo2", name:"TIGUL (EGZ2)", categoria:"protagonista", procedencia:"sodo", subtipo:"rider", acabado:"estandar" },
+  { id:"rider-kei-sodo2", name:"KEI (EGZ2)", categoria:"protagonista", procedencia:"sodo", subtipo:"rider", acabado:"estandar" },
+  { id:"rider-myth-dragon-sodo2", name:"MY-TH DRAGON RISING (EGZ2)", categoria:"protagonista", procedencia:"sodo", subtipo:"rider", acabado:"estandar" },
   { id:"exaid-ride-eggs", name:"Ex-Aid Ride Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"legend-ride-eggs", acabado:"estandar" },
   { id:"saber-ride-eggs", name:"Saber Ride Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"legend-ride-eggs", acabado:"estandar" },
   { id:"kabuto-ride-eggs", name:"Kabuto Ride Eggs", categoria:"gimmick", procedencia:"dx", subtipo:"legend-ride-eggs", acabado:"estandar" },
@@ -2440,6 +2452,111 @@ const PRODUCTS = [
     gallery:["GIMMICK/AVEX/THEME SONG CD ONE SHOT CD+TOY/00.webp",
              "GIMMICK/AVEX/THEME SONG CD ONE SHOT CD+TOY/01.webp"],
     contains:["rampage-seed-eggs"] },
+
+  /* ================= Oficial nuevo 2026-12-23 (Bandai Toys, ficha oficial) ================= */
+  { id:"dx-rider-eggs-set-03", title:"DX RIDER EGGS SET 03", procedencia:"dx", entrega:"garantizada",
+    date:"2026-11-21", dateType:"release", price:2200,
+    img:"GIMMICK/DX/DX RIDER EGGS SET 03/00-thumb.webp",
+    gallery:["GIMMICK/DX/DX RIDER EGGS SET 03/00.webp",
+             "GIMMICK/DX/DX RIDER EGGS SET 03/01.webp",
+             "GIMMICK/DX/DX RIDER EGGS SET 03/02.webp",
+             "GIMMICK/DX/DX RIDER EGGS SET 03/03.webp",
+             "GIMMICK/DX/DX RIDER EGGS SET 03/04.webp",
+             "GIMMICK/DX/DX RIDER EGGS SET 03/05.webp",
+             "GIMMICK/DX/DX RIDER EGGS SET 03/06.webp",
+             "GIMMICK/DX/DX RIDER EGGS SET 03/07.webp"],
+    contains:["ride-eggs-7","w-ride-eggs","bat-seed-eggs"] },
+
+  /* Bandai lo traduce como "X RISE THRASHER". Trae el Ride Eggs 5. */
+  { id:"dx-x-rise-slasher", title:"DX X-RISE SLASHER", procedencia:"dx", entrega:"garantizada",
+    date:"2026-12-05", dateType:"release", price:7480,
+    img:"ARMA/DX/DX X-RISE SLASHER/00-thumb.webp",
+    gallery:["ARMA/DX/DX X-RISE SLASHER/00.webp",
+             "ARMA/DX/DX X-RISE SLASHER/01.webp",
+             "ARMA/DX/DX X-RISE SLASHER/02.webp",
+             "ARMA/DX/DX X-RISE SLASHER/03.webp"],
+    contains:["arma-x-rise-slasher-dx","ride-eggs-5"] },
+
+  /* La caja trae el Driver y el X-Rise Slasher: hace innecesarios los dos sueltos. */
+  { id:"dx-myth-driver-slasher-set", title:"DX MY-TH DRIVER & X-RISE SLASHER SET", procedencia:"dx", entrega:"garantizada",
+    date:"2026-12-05", dateType:"release", price:15400,
+    reemplaza:["dx-myth-driver","dx-x-rise-slasher"],
+    componentes:["driver-myth"],
+    img:"DISPOSITIVO/DX/DX MY-TH DRIVER & X-RISE SLASHER SET/00-thumb.webp",
+    gallery:["DISPOSITIVO/DX/DX MY-TH DRIVER & X-RISE SLASHER SET/00.webp",
+             "DISPOSITIVO/DX/DX MY-TH DRIVER & X-RISE SLASHER SET/01.webp",
+             "DISPOSITIVO/DX/DX MY-TH DRIVER & X-RISE SLASHER SET/02.webp",
+             "DISPOSITIVO/DX/DX MY-TH DRIVER & X-RISE SLASHER SET/03.webp"],
+    contains:["ride-eggs-1","drv-myth-dx","arma-x-rise-slasher-dx","ride-eggs-5"] },
+
+  { id:"taf-myth-dragon-rising", title:"TAF KAMEN RIDER MY-TH DRAGON RISING", procedencia:"taf", entrega:"garantizada",
+    date:"2026-12-05", dateType:"release", price:4950,
+    img:"PROTAGONISTA/TAF/TAF KAMEN RIDER MY-TH DRAGON RISING/00-thumb.webp",
+    gallery:["PROTAGONISTA/TAF/TAF KAMEN RIDER MY-TH DRAGON RISING/00.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER MY-TH DRAGON RISING/01.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER MY-TH DRAGON RISING/02.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER MY-TH DRAGON RISING/03.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER MY-TH DRAGON RISING/04.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER MY-TH DRAGON RISING/05.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER MY-TH DRAGON RISING/06.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER MY-TH DRAGON RISING/07.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER MY-TH DRAGON RISING/08.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER MY-TH DRAGON RISING/09.webp"],
+    contains:["rider-myth-dragon-taf"] },
+
+  /* Fotos: Hobby Search (1999) y Bandai; la ficha de Bandai aun no trae imagenes. */
+  { id:"sv-myth-dragon-rising", title:"RIDER HERO SERIES KAMEN RIDER MY-TH DRAGON RISING", procedencia:"sofv", entrega:"garantizada",
+    date:"2026-12-05", dateType:"release", price:1100,
+    img:"PROTAGONISTA/SOFT VINYL/RIDER HERO SERIES KAMEN RIDER MY-TH DRAGON RISING/00-thumb.webp",
+    gallery:["PROTAGONISTA/SOFT VINYL/RIDER HERO SERIES KAMEN RIDER MY-TH DRAGON RISING/00.webp",
+             "PROTAGONISTA/SOFT VINYL/RIDER HERO SERIES KAMEN RIDER MY-TH DRAGON RISING/01.webp",
+             "PROTAGONISTA/SOFT VINYL/RIDER HERO SERIES KAMEN RIDER MY-TH DRAGON RISING/02.webp"],
+    contains:["rider-myth-dragon-sofv"] },
+
+  { id:"taf-valz", title:"TAF KAMEN RIDER VALZ", procedencia:"taf", entrega:"garantizada",
+    date:"2027-01-09", dateType:"release", price:4400,
+    img:"PROTAGONISTA/TAF/TAF KAMEN RIDER VALZ/00-thumb.webp",
+    gallery:["PROTAGONISTA/TAF/TAF KAMEN RIDER VALZ/00.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER VALZ/01.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER VALZ/02.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER VALZ/03.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER VALZ/04.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER VALZ/05.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER VALZ/06.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER VALZ/07.webp",
+             "PROTAGONISTA/TAF/TAF KAMEN RIDER VALZ/08.webp"],
+    contains:["rider-valz-taf"] },
+
+  /* Preventa en Kamen Rider Store el 12-dic; venta general el 9-ene-2027. */
+  { id:"dx-rider-eggs-tom-jerry", title:"DX RIDER EGGS TOM AND JERRY COLLECTION", procedencia:"dx", entrega:"garantizada",
+    date:"2026-12-12", dateType:"release", price:1980,
+    img:"GIMMICK/DX/DX RIDER EGGS TOM AND JERRY COLLECTION/00-thumb.webp",
+    gallery:["GIMMICK/DX/DX RIDER EGGS TOM AND JERRY COLLECTION/00.webp",
+             "GIMMICK/DX/DX RIDER EGGS TOM AND JERRY COLLECTION/01.webp",
+             "GIMMICK/DX/DX RIDER EGGS TOM AND JERRY COLLECTION/02.webp",
+             "GIMMICK/DX/DX RIDER EGGS TOM AND JERRY COLLECTION/03.webp",
+             "GIMMICK/DX/DX RIDER EGGS TOM AND JERRY COLLECTION/04.webp"],
+    contains:["tom-jerry-ride-eggs","taffy-seed-eggs"] },
+
+  { id:"sg-sodo2-kei", title:"SO-DO KEI (EGZ2)", procedencia:"sodo", entrega:"garantizada",
+    date:"2026-12-14", dateType:"release", price:1298,
+    priceLabel:"¥649 por caja · tipos 9 y 10 (A y B)",
+    img:"PROTAGONISTA/SO-DO/SO-DO KEI/00-thumb.webp",
+    gallery:["PROTAGONISTA/SO-DO/SO-DO KEI/00.webp",
+             "PROTAGONISTA/SO-DO/SO-DO KEI/01.webp",
+             "PROTAGONISTA/SO-DO/SO-DO KEI/02.webp"],
+    contains:["rider-kei-sodo2"] },
+
+  { id:"sg-sodo2-myth-dragon", title:"SO-DO MY-TH DRAGON RISING (EGZ2)", procedencia:"sodo", entrega:"garantizada",
+    date:"2026-12-14", dateType:"release", price:1298,
+    priceLabel:"¥649 por caja · tipos 11 y 12 (A y B)",
+    img:"PROTAGONISTA/SO-DO/SO-DO MY-TH DRAGON RISING/00-thumb.webp",
+    gallery:["PROTAGONISTA/SO-DO/SO-DO MY-TH DRAGON RISING/00.webp",
+             "PROTAGONISTA/SO-DO/SO-DO MY-TH DRAGON RISING/01.webp",
+             "PROTAGONISTA/SO-DO/SO-DO MY-TH DRAGON RISING/02.webp",
+             "PROTAGONISTA/SO-DO/SO-DO MY-TH DRAGON RISING/03.webp",
+             "PROTAGONISTA/SO-DO/SO-DO MY-TH DRAGON RISING/04.webp"],
+    contains:["rider-myth-dragon-sodo2"] },
 ];
 
 PRODUCTS.forEach(p => { p.month = p.date.slice(0,7); });
