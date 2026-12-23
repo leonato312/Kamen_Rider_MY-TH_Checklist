@@ -24,13 +24,16 @@ En `docs/` de este repo (Myth) están los MAESTRO 1-3 (checklist, investigacion,
 
 ## Estado al 2026-12-23
 
-- Myth: 156 productos. Ultimo contenido agregado: DX Rider Eggs Set 03, DX X-Rise Slasher, DX MY-TH Driver & X-Rise Slasher Set, TAF MY-TH Dragon Rising, TAF Valz, Rider Hero Series MY-TH Dragon Rising, DX Rider Eggs Tom and Jerry (fecha fijada por el usuario: 2026-12-12), SO-DO Kei y SO-DO MY-TH Dragon Rising (EGZ2).
+- Myth: 160 productos. Despues se agregaron DX Rider Eggs Random Box 03 y 3 zapatillas HAWKINS x MY-TH (huevo DX Kiba Ride Eggs), y se reemplazaron imagenes de baja calidad desde el 15-oct (EXPACK, Legend Sets 03-05, Zodiac Weapons 02, SG Random Box 02, Geats, Televi Magazine, Boots Snack Set, Super Terebi-kun).
+- Antes de eso: Ultimo contenido agregado: DX Rider Eggs Set 03, DX X-Rise Slasher, DX MY-TH Driver & X-Rise Slasher Set, TAF MY-TH Dragon Rising, TAF Valz, Rider Hero Series MY-TH Dragon Rising, DX Rider Eggs Tom and Jerry (fecha fijada por el usuario: 2026-12-12), SO-DO Kei y SO-DO MY-TH Dragon Rising (EGZ2).
 - Nombre: se mantiene "X-RISE SLASHER" (Bandai en ingles lo escribe "X RISE THRASHER"; decision del usuario).
 - Omegahorn, Gavan Infinity, Zeztz, Gavv: sin cambios en esta ronda (Omegahorn ya cubria todo lo oficial de oct-dic).
 
 ## Pendiente (sin foto oficial = no entra)
 
-- DX Rider Eggs Random Box 03 (26-dic, 770 yenes) y GP Rider Eggs 03: esperar fotos oficiales.
+- GP Rider Eggs 03: esperar fotos oficiales.
+- Kamen Rider Dinosa: DX Dibone Driver (7480 yenes) y DX Bakiboki Dino Sword (4950 yenes), 26-dic segun escaneo de revista y preventa de Tokullectibles. Sin anuncio ni foto oficial: agregar cuando Bandai los publique (revisar desde el 27-dic).
+- Siguen flojas: Hedgehog Campaign (solo banner) y Super Terebi-kun (portada pequena).
 - Exclusivas de tienda (RHS heavy-paint, Kamen Rider Store 12/26, HAWKINS Mach Aisle, Shimamura/Happy Bag), Ichiban Kuji MY-TH y Zeztz (11/27): sin foto o sin decidir.
 - Omegahorn: Machiboke PROJECT R.E.D. (nov) y HG PROJECT R.E.D. (dic, semana 4): solo hay foto de un revendedor; CG EgolGear 01; precios y fechas de los trajes de Ropa.
 - Filtraciones de Crane Joe (nuevo Rival Rider, Zodiac Set 03, Rider Eggs Set 04-08, TAF Rival) NO son oficiales: no agregar hasta que Bandai los publique.
