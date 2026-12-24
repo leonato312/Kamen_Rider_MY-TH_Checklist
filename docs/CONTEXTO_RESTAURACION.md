@@ -31,7 +31,7 @@ En `docs/` de este repo (Myth) están los MAESTRO 1-3 (checklist, investigacion,
 
 ## Pendiente (sin foto oficial = no entra)
 
-- 2026-12-25: agregados Dinoza (DX Dibone Driver, Bakiboki Dino Sword, set, TAF y Soft Vinyl), 4 Soft Vinyl de Kamen Rider Store, GP Rider Eggs 03, Machiboke y Nyaider 5, Uchusen 195 y Happy Bag Shimamura. Total: 174 productos.
+- 2026-12-25: agregados Dinoza (DX Dibone Driver, Bakiboki Dino Sword, set, TAF y Soft Vinyl), 4 Soft Vinyl de Kamen Rider Store, GP Rider Eggs 03, Machiboke y Nyaider 5, Uchusen 195 y Happy Bag Shimamura. Total: 175 productos (incluye RIDE EGGS 3 GET CAMPAIGN, el huevo de tigre).
 - Imagenes de Dinoza a 500 px: reemplazar cuando Bandai publique las grandes.
 - Sin agregar: RHS heavy-paint RID y MAOU (sin foto), Ichiban Kuji, peluches Chibi y calendario 2027.
 - La fecha del Happy Bag no esta publicada (2099-12-31).
