@@ -31,8 +31,10 @@ En `docs/` de este repo (Myth) están los MAESTRO 1-3 (checklist, investigacion,
 
 ## Pendiente (sin foto oficial = no entra)
 
-- GP Rider Eggs 03: esperar fotos oficiales.
-- Kamen Rider Dinosa: DX Dibone Driver (7480 yenes) y DX Bakiboki Dino Sword (4950 yenes), 26-dic segun escaneo de revista y preventa de Tokullectibles. Sin anuncio ni foto oficial: agregar cuando Bandai los publique (revisar desde el 27-dic).
+- 2026-12-25: agregados Dinoza (DX Dibone Driver, Bakiboki Dino Sword, set, TAF y Soft Vinyl), 4 Soft Vinyl de Kamen Rider Store, GP Rider Eggs 03, Machiboke y Nyaider 5, Uchusen 195 y Happy Bag Shimamura. Total: 174 productos.
+- Imagenes de Dinoza a 500 px: reemplazar cuando Bandai publique las grandes.
+- Sin agregar: RHS heavy-paint RID y MAOU (sin foto), Ichiban Kuji, peluches Chibi y calendario 2027.
+- La fecha del Happy Bag no esta publicada (2099-12-31).
 - Siguen flojas: Hedgehog Campaign (solo banner) y Super Terebi-kun (portada pequena).
 - Exclusivas de tienda (RHS heavy-paint, Kamen Rider Store 12/26, HAWKINS Mach Aisle, Shimamura/Happy Bag), Ichiban Kuji MY-TH y Zeztz (11/27): sin foto o sin decidir.
 - Omegahorn: Machiboke PROJECT R.E.D. (nov) y HG PROJECT R.E.D. (dic, semana 4): solo hay foto de un revendedor; CG EgolGear 01; precios y fechas de los trajes de Ropa.
