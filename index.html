@@ -806,6 +806,7 @@ const PIEZAS_CATALOG = [
   { id:"ride-eggs-6-special",     name:"Ride Eggs 6 (Special ver.)",    categoria:"gimmick",      procedencia:"dx",     subtipo:"ride-eggs",         acabado:"special" },
   { id:"ride-eggs-8",             name:"Ride Eggs 8",                   categoria:"gimmick",      procedencia:"dx",     subtipo:"ride-eggs",         acabado:"estandar" },
   { id:"ride-eggs-10",            name:"Ride Eggs 10",                  categoria:"gimmick",      procedencia:"dx",     subtipo:"ride-eggs",         acabado:"estandar" },
+  { id:"ride-eggs-10-flame",      name:"Ride Eggs 10 (Flame ver.)",     categoria:"gimmick",      procedencia:"dx",     subtipo:"ride-eggs",         acabado:"flame" },
   { id:"ride-eggs-11",            name:"Ride Eggs 11",                  categoria:"gimmick",      procedencia:"dx",     subtipo:"ride-eggs",         acabado:"estandar" },
   { id:"ride-eggs-11-special",    name:"Ride Eggs 11 (Special ver.)",   categoria:"gimmick",      procedencia:"dx",     subtipo:"ride-eggs",         acabado:"special" },
   { id:"ride-eggs-5", name:"Ride Eggs 5", categoria:"gimmick", procedencia:"dx", subtipo:"ride-eggs", acabado:"estandar" },
@@ -2796,10 +2797,21 @@ const PRODUCTS = [
     gallery:["GIMMICK/PROMOCIONALES/UCHUSEN VOL 195-MAJADE SEED EGGS/00.webp"],
     contains:["majade-seed-eggs"] },
 { id:"ropa-shimamura-happybag", title:"SHIMAMURA KIDS HAPPY BAG 5-PIECE SET (MY-TH SEED EGGS WINTER VER.)", procedencia:"shimamura", entrega:"garantizada",
-    date:"2099-12-31", dateType:"release", price:3300,
+    date:"2026-12-31", dateExact:false, dateType:"release", price:3300,
     img:"ROPA/SHIMAMURA/SHIMAMURA KIDS HAPPY BAG 5-PIECE SET (MY-TH SEED EGGS WINTER VER)/00-thumb.webp",
-    gallery:["ROPA/SHIMAMURA/SHIMAMURA KIDS HAPPY BAG 5-PIECE SET (MY-TH SEED EGGS WINTER VER)/00.webp"],
+    gallery:["ROPA/SHIMAMURA/SHIMAMURA KIDS HAPPY BAG 5-PIECE SET (MY-TH SEED EGGS WINTER VER)/00.webp",
+             "ROPA/SHIMAMURA/SHIMAMURA KIDS HAPPY BAG 5-PIECE SET (MY-TH SEED EGGS WINTER VER)/01.webp"],
     contains:["pz-ropa-shimamura-happybag","myth-seed-eggs-winter"] },
+  /* Servicio por cupon de Terebi-kun 2-3 (25-dic): DVD + huevo, envio desde fines de marzo 2027.
+     El huevo va garantizado para los primeros 10,000 pedidos. */
+  { id:"promo-terebikun-dvd-salmon", title:"TEREBI-KUN HYPER BATTLE DVD FIRE SALMON FRAME + RIDE EGGS 10 (FLAME VER.)",
+    procedencia:"promo", entrega:"garantizada",
+    date:"2027-03-31", dateExact:false, dateType:"release", price:4980,
+    img:"GIMMICK/PROMOCIONALES/TEREBI-KUN HYPER BATTLE DVD-RIDE EGGS 10 FLAME/00-thumb.webp",
+    gallery:["GIMMICK/PROMOCIONALES/TEREBI-KUN HYPER BATTLE DVD-RIDE EGGS 10 FLAME/00.webp",
+             "GIMMICK/PROMOCIONALES/TEREBI-KUN HYPER BATTLE DVD-RIDE EGGS 10 FLAME/01.webp",
+             "GIMMICK/PROMOCIONALES/TEREBI-KUN HYPER BATTLE DVD-RIDE EGGS 10 FLAME/02.webp"],
+    contains:["ride-eggs-10-flame"] },
 ];
 
 PRODUCTS.forEach(p => { p.month = p.date.slice(0,7); });
